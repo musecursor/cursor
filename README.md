@@ -15,6 +15,12 @@ Head over to [our website](https://cursor.com/) to download Cursor.
 - Download: https://cursor.com
 - Features: https://cursor.com/features
 - Community forum: https://forum.cursor.com/
+- GitHub: https://github.com/cursor/cursor
+- X (Twitter): https://x.com/cursor_ai
+
+## Notes for contributors
+
+This repository is a public mirror for issue tracking and discussions. Product code is developed privately, so most pull requests here are limited to documentation fixes — for bug reports and feature requests, please use [the forum](https://forum.cursor.com/) first.
 
 ## Security
 
